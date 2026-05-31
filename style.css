@@ -1,0 +1,98 @@
+*{padding: 0;
+  margin: 0;
+  box-sizing: border-box;}
+
+body{font-family: sans-serif;
+     padding: 20px;
+    background-color: #F5F7FA;}
+
+nav{display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2563EB;
+   border-radius: 10px;}
+
+nav a{color: white;}
+nav a:hover{color: #10B981;
+           background-color: white;
+           border-radius: 10px;}
+
+nav ul{ display: flex;
+       list-style: none;
+       gap: 20px;
+       padding: 20px;}
+
+nav ul li a{text-decoration: none;}
+
+.hero{text-align: center;
+     margin-top: 20px;
+     margin-bottom: 20px;}
+
+h1{margin-bottom: 20px;}
+
+h2{margin-bottom: 20px;}
+
+p{margin-bottom: 20px;}
+
+button{margin-right: 20px;
+       padding: 10px 20px;
+       background-color: #10B981;
+      border: none;
+      border-radius: 10px;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s ease;
+      box-shadow: 0 0 10px rgba(0, 0,0,0.1);}
+button:hover{ 
+  background-color: #2563EB;
+transform: translateY(-5px);}
+
+.statistic-cards{text-align: center;}
+
+.card-container{display: flex;
+                justify-content: center;
+                gap: 20px;
+                margin-bottom: 20px;
+               flex-wrap: wrap;}
+
+.card{background-color: white;
+      padding: 20px;
+      border-radius: 10px;
+      border: 2px solid #2563EB;
+      width: 140px;
+      height: 140px;
+     box-shadow: 0 0 10px rgba(0, 0, 0,0.1);
+     transition: 0.3s ease;}
+.card:hover{transform: translateY(-5px);}
+
+.card ul{list-style: none;}
+
+.todays-goals{text-align: center;
+             margin-bottom: 20px;}
+
+.todays-goals ul{list-style: none;}
+.todays-goals ul li{margin-bottom: 20px;}
+
+.progress-bar{
+          margin-bottom: 20px;
+         height: 15px;
+       background-color: white;}
+
+.progress-fill-strength{
+       margin-bottom: 20px;
+          width: 70%;
+        height: 15px;
+        background-color: #10B981;}
+       
+
+.progress-fill-running{
+       margin-bottom: 20px;
+         width: 50%;
+       height: 15px;
+       background-color: #10B981;}
+
+.progress-fill-sleep{
+       margin-bottom: 20px;
+       width: 80%;
+       height: 15px;
+       background-color: #10B981;}
